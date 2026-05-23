@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "594318162342",
+    "project_id": "proyecto-frankie",
+    "storage_bucket": "proyecto-frankie.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594318162342:android:c9ff52261be51e5af87767",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKgc2fijptUKKGuFsX8YE7GpocqkR7FCc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
